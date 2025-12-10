@@ -29,14 +29,14 @@ public class LearnLinkedList {
         // Iterator
         Iterator<String> fl = fruits.iterator();
         while(fl.hasNext()){
-            System.out.println("Iterator :"+fl.next());
+            System.out.print("Iterator :"+fl.next());
         }
         System.out.println();
 
         // ListIterator
         Iterator<String> fl1 = fruits.listIterator();
         while(fl1.hasNext()){
-            System.out.println("ListIterator :"+fl1.next());
+            System.out.print("ListIterator :"+fl1.next());
         }
 
         // Sub List
@@ -46,7 +46,7 @@ public class LearnLinkedList {
         List<String> smallList1 = fruits.subList(1 , 3);
         System.out.println(smallList1);
         List<String> smallList2 = fruits.subList(1 , 2);
-        System.out.println(smallList2);
+        System.out.print(smallList2);
     }
 
 }

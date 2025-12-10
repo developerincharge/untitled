@@ -2,10 +2,14 @@ package arraylist;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Set;
+import java.util.TreeSet;
 
 public class QuickCode {
     public static void main(String[] args) {
         List<String> list = new ArrayList<>();
+        Set<String> fruits = new TreeSet<>();
+
 
         // Add elements to the list
         list.add("Java");
@@ -13,6 +17,14 @@ public class QuickCode {
         list.add("Hello");
         list.add("World");
 
+        // add list of fruits
+        fruits.add("Apple");
+        fruits.add("Banana");
+        fruits.add("Pear");
+        fruits.add("Apple");
+
+
+        System.out.println(fruits);
         // call the printList method to Print the list items
         printList(list);
 

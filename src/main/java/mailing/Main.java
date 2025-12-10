@@ -14,8 +14,9 @@ public class Main {
     public static void main(String[] args) {
 
 
-        String to = "fahoca5183@kindomd.com";
-        String from = "syedrizvidev007@gmail.com";
+
+        String to = "syedrizvidev007@gmail.com";
+        String from = "syedrizvi3743@gmail.com";
 
         String host = "smtp.gmail.com";
         //String port = "465";
@@ -27,7 +28,7 @@ public class Main {
 
         Session session = Session.getInstance(properties,new javax.mail.Authenticator() {
             protected PasswordAuthentication getPasswordAuthentication() {
-                return new PasswordAuthentication("syedrizvidev007@gmail.com","Mohammad786*");
+                return new PasswordAuthentication("syedrizvi3743@gmail.com","Neverchange786");
             }
         });
 

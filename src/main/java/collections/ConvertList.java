@@ -24,7 +24,7 @@ class MyComparator implements Comparator<Integer> {
 public class ConvertList {
     public static void main(String[] args) {
 
-        List<String> words = Arrays.asList("banana",  "orange", "apple", "dates","kiwi", "strawberry", "blueberry");
+        List<String> words = Arrays.asList("banana",  "orange", "apple", "strawberry", "blueberry");
         words.sort(new StringLengthComparator());
         System.out.println(words);
    //  s1    s2

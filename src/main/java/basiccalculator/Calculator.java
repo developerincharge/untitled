@@ -28,15 +28,19 @@ public class Calculator {
     public static Object calculate(double a, double b, String operation) {
         switch (operation) {
             case "+":
+                System.out.println("Addition : ");
                 return add(a, b);
             case "-":
+                System.out.println("Substraction : ");
                 return subtract(a, b);
             case "*":
+                System.out.println("Multiplication : ");
                 return multiply(a, b);
             case "/":
+                System.out.println("Division : ");
                 return divide(a, b);
             default:
-                return "Invalid operation";
+                return "Invalid Calculator operation";
         }
     }
     
@@ -81,16 +85,16 @@ public class Calculator {
         if (output instanceof String) {
             System.out.println("Cannot chain operations due to: " + output);
         } else {
-            System.out.print("Pick another operation (+, -, *, /) or 'q' to quit: ");
+            System.out.print("Enter an operation (+, -, *, /) or 'q' to quit: ");
             String newOperation = scanner.nextLine().trim();
-            
+
             if (!newOperation.equalsIgnoreCase("q")) {
                 double n3 = getNumberInput(scanner, "Enter next number: ");
                 Object finalOutput = calculate((Double) output, n3, newOperation);
                 System.out.printf("%.2f %s %.2f = %s%n", (Double) output, newOperation, n3, finalOutput);
+
             }
         }
-        
         scanner.close();
         System.out.println("Calculator closed. Thank you!");
     }

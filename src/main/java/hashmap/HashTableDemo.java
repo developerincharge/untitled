@@ -22,7 +22,7 @@ public class HashTableDemo {
         hashTable.remove(3);
         System.out.println("Hashtable after removing 3: " + hashTable);
       //  hashTable.put(4, null); // This will throw NullPointerException
-      //  hashTable.put(null, "Grapes"); // This will also throw NullPointerException
+      // hashTable.put(null, "Grapes"); // This will also throw NullPointerException
 
         Hashtable<Integer, String> map = new Hashtable<>();
         // HashMap is not synchronized and not thread-safe

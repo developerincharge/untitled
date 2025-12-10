@@ -14,7 +14,7 @@ public class Main {
 
     public static void main(String[] args) {
 
-        printItems(10, 10);
+        printItems(2, 2);
 
     }
 }

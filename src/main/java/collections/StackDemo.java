@@ -14,8 +14,6 @@ public class StackDemo {
         stack.push(30);
         stack.push(40);
         stack.push(50);
-
-
         System.out.println("Popped element: " + stack.pop());
         System.out.println("Popped element: " + stack.pop());
         System.out.println("Stack after popping two elements: " + stack);

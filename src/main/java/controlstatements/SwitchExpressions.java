@@ -4,50 +4,57 @@ import java.util.Scanner;
 
 public class SwitchExpressions {
     public static void main(String[] args) {
-
-
-        /*
-         * Switch expressions are a new feature in Java 14.
-         * switch(value){
-         * case "option1" -> " You have selected option 1";
-         * case "option2" -> " You have selected option 2";
-         * default -> " You have selected an invalid option";
-         * };
-         */
-
-
-        System.out.println("Choose an Option: ");
+        System.out.println("=== Letter Type Checker ===");
+        System.out.println("Enter a single letter: ");
         Scanner scanner = new Scanner(System.in);
 
-        int choice = scanner.nextInt();
-        System.out.println(menuOptions(choice));
-        System.out.println("Thank for using the program");
-
-
-//
-//        int day = scanner.nextInt();
-//        String dayOfWeek = switch(day){
-//            case 1, 2, 3, 4, 5 -> "Weekday";
-//            case 6, 7 -> "Weekend";
-//            default -> "Invalid Day";
-//        };
-//        System.out.println(dayOfWeek);
-//        System.out.println("Thank for using the program");
-
-
+        String input = scanner.nextLine();
+        
+        if (input.isEmpty()) {
+            System.out.println("No input provided.");
+        } else if (input.length() > 1) {
+            System.out.println("Please enter only ONE letter, not: \"" + input + "\"");
+        } else {
+            char letter = input.charAt(0);
+            String result = checkLetterType(letter);
+            System.out.println("Result: " + result);
+        }
+        
+        System.out.println("\nThanks for using the program!");
+        scanner.close();
     }
 
-    private static String menuOptions(int choice) {
-
-        return switch(choice){
-            case 1, 5, 6 ->  "Hello";
-            case 2 ->  "GoodBye";
-            case 3 ->  "Silence";
-            case 4 ->  {
-                int sum = 2 + 2;
-                yield "The sum of 2 + 2 = "+sum;
-            }
-            default -> "Invalid Choice";
+    private static String checkLetterType(char letter) {
+        // Check if input is a letter
+        if (!Character.isLetter(letter)) {
+            return "Error: '" + letter + "' is not a letter. Please enter A-Z or a-z.";
+        }
+        
+        // Convert to lowercase for easier comparison
+        char lowerLetter = Character.toLowerCase(letter);
+        
+        // Switch expression to determine vowel or consonant
+        return switch(lowerLetter) {
+            case 'a', 'e', 'i', 'o', 'u' -> 
+                "The letter '" + letter + "' is a vowel.";
+            default -> 
+                "The letter '" + letter + "' is a consonant.";
         };
+    }
+    
+    // Bonus: Alternative method using traditional switch statement
+    private static String checkLetterTypeTraditional(char letter) {
+        if (!Character.isLetter(letter)) {
+            return "'" + letter + "' is not a letter.";
+        }
+        
+        char lowerLetter = Character.toLowerCase(letter);
+        
+        switch(lowerLetter) {
+            case 'a': case 'e': case 'i': case 'o': case 'u':
+                return "'" + letter + "' is a vowel.";
+            default:
+                return "'" + letter + "' is a consonant.";
+        }
     }
 }

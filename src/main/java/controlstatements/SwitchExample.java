@@ -4,7 +4,8 @@ import java.util.Scanner;
 
 public class SwitchExample {
     public static void main(String[] args) {
-        /*
+
+                /*
         switch(expression){
           case value1:  statement1;
           break;
@@ -15,30 +16,11 @@ public class SwitchExample {
         } */
 
 
-          System.out.println("Choose an Option: ");
+        System.out.println("Choose an Option: ");
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Enter a Number (1 - 7) day Of the Week");
 
-           Scanner scanner = new Scanner(System.in);
-//
-//        int choice = scanner.nextInt();
-//
-//        switch(choice){
-//            case 1:
-//                System.out.println("Hello");
-//                break;
-//            case 2:
-//                System.out.println("GoodBye");
-//                break;
-//            case 3:
-//                System.out.println("Silence");
-//                break;
-//            default:
-//                System.out.println("Invalid Choice");
-//        }
-//        System.out.println("Thank for using the program");
-//
-
-     int day = scanner.nextInt();
-
+        int day = scanner.nextInt();
      switch(day){
          case 1:
              System.out.println("First day is Monday");
@@ -61,9 +43,10 @@ public class SwitchExample {
          case 7:
              System.out.println("Seventh day is Sunday");
              break;
-         default:
-             System.out.println("Invalid Day");
-     }
-        System.out.println("Thank for using the program");
+            default:
+                System.out.println("Invalid entry! Please enter correct day between 1 and 7");
+         }
+    scanner.close();
+
     }
 }

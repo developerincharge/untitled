@@ -47,13 +47,16 @@ public class StreamDemo {
         List<Integer> numbers2 = Arrays.asList(1, 2, 3, 4, 5);
         Stream<Integer> stream = numbers2.stream();
         System.out.println(Arrays.toString(stream.toArray()));
+
         // 2. From Arrays
         String[] array = {"a","b","c"};
         Stream<String> stream1 = Arrays.stream(array);
         System.out.println(Arrays.toString(stream1.toArray()));
+
         // 3. Using Stream.of()
         Stream<String> stream2 = Stream.of("a", "b", "c");
         System.out.println(Arrays.toString(stream2.toArray()));
+
         // 4. Infinite Stream
         Stream<Integer> generate = Stream.generate(() -> 1).limit(10);
         System.out.println(Arrays.toString(generate.toArray()));
