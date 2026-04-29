@@ -7,7 +7,7 @@ public class NonRepeatedCharacterDemo {
 
     public static void main(String[] args) {
 
-         char c = getFirstNonRepeatedChar("aabbcddeffg");
+         char c = getFirstNonRepeatedChar("aabbeddeffg");
         System.out.println("Non Repeated Character = "+c);
 
     }

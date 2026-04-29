@@ -37,7 +37,9 @@ public class GC {
             Thread.currentThread().interrupt();
         }
         System.out.println("Requesting Garbage Collection...");
+        //System.out.println("After Running System.gc(): " + phone);
         System.out.println(phoneWeakReference.get());
+
 
 
     }

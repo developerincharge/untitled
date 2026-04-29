@@ -16,7 +16,8 @@ public class PlayForLoop {
 //            System.out.println(" "+i);
 //        }
 
-//        for (int i = 10; i > 0; i+=2) {
+          // loops never stops
+//        for (int i = 10; i >= 0; i+=2) {
 //            System.out.println(i);
 //        }
 
@@ -24,7 +25,7 @@ public class PlayForLoop {
 //          for (int i = 10; i > 0; i-=2) {
 //            System.out.println(i);
 //        }
-
+//
 //        for (int i = 10; i > 0; i-=5) {
 //            System.out.println(i);
 //        }

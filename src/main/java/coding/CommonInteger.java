@@ -15,10 +15,9 @@ public class CommonInteger {
 
    //     System.out.println();
         // sort the array  and remove the duplicate value
-        //System.out.println("# duplicates element #");
+        System.out.println("# duplicates element #");
         Arrays.stream(array1)
-                .filter(x -> Arrays.stream(array2)
-                .anyMatch(y -> x == y))
+                .filter(x -> Arrays.stream(array2).anyMatch(y -> x == y))
                 .boxed()
                 .collect(Collectors.toSet())
                 .forEach(System.out::print);
@@ -26,9 +25,8 @@ public class CommonInteger {
     }
 
     public static void fetchCommonElement(int[] arr1, int[] arr2) {
-       // System.out.println("## first way  ##");
-        Arrays.stream(arr1).filter(i -> Arrays.stream(arr2)
-                .anyMatch(j -> i == j)).forEach(System.out::println);
+        System.out.println("## first way  ##");
+        Arrays.stream(arr1).filter(i -> Arrays.stream(arr2).anyMatch(j -> i == j)).forEach(System.out::println);
 //
 //       // System.out.println("## Second way  ##");
 //        Arrays.stream(arr1)

@@ -26,24 +26,24 @@ public class CountOfEvenOrOddNumbers {
 
     // Main method to test the countEvenNumbers method
     public static void main(String[] args) {
-        CountOfEvenOrOddNumbers counter = new CountOfEvenOrOddNumbers();
+        CountOfEvenOrOddNumbers countInteger = new CountOfEvenOrOddNumbers();
 
         // Test cases
         int[] nums1 = {}; // Empty array
-        System.out.println("countEvenNumbers({}) => ::" );
-        counter.countEvenNumbers(nums1); // Expected: 0
+        System.out.println("countEvenNumbers in empty array ({}) ::" );
+        countInteger.countEvenNumbers(nums1); // Expected: 0
 
-        int[] nums2 = {1, 3, 5, 7, 9}; // No even numbers
-        System.out.println("countEvenNumbers({1, 3, 5, 7, 9}) => ::" );
-        counter.countEvenNumbers(nums2); // Expected: 5
+        int[] nums2 = {1, 3, 5, 8, 7, 9}; // No even numbers
+        System.out.println("countOddNumbers from num2 [] = {1, 3, 5, 7, 9} ::" );
+        countInteger.countEvenNumbers(nums2); // Expected: 5
 
         int[] nums3 = {2, 4, 6, 8, 10}; // All even numbers
-        System.out.println("countEvenNumbers({2, 4, 6, 8, 10}) => ::" );
-        counter.countEvenNumbers(nums3); // Expected: 5
+        System.out.println("countEvenNumbers from nums3 [] = {2, 4, 6, 8, 10} ::" );
+        countInteger.countEvenNumbers(nums3); // Expected: 5
 
         int[] nums4 = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}; // Mixed even and odd numbers
-        System.out.println("countEvenNumbers({1, 2, 3, 4, 5, 6, 7, 8, 9, 10}) => ::" );
-        counter.countEvenNumbers(nums4); // Expected  Even: 5, Odd:5
+        System.out.println("count of Even and Odd Numbers from nums4 [] = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10} ::" );
+        countInteger.countEvenNumbers(nums4); // Expected  Even: 5, Odd:5
     }
 
 }

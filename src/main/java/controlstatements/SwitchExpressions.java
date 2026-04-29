@@ -13,7 +13,7 @@ public class SwitchExpressions {
         if (input.isEmpty()) {
             System.out.println("No input provided.");
         } else if (input.length() > 1) {
-            System.out.println("Please enter only ONE letter, not: \"" + input + "\"");
+            System.out.println("Please enter only ONE letter, not: " + input + ". Try again.");
         } else {
             char letter = input.charAt(0);
             String result = checkLetterType(letter);

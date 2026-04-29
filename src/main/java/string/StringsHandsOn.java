@@ -29,13 +29,12 @@ public class StringsHandsOn {
         String newName = new String ("John");
         System.out.println("Change firstName :  "+newName);
         System.out.println("Last Name: " + lastName);
-       // if(firstName == newName){
-        if(firstName.equals(newName)){
+       // if(firstName == newName){ // compare the reference of both string
+       if(firstName.equals(newName)){ // compare the content of both string
             System.out.println("Both firstName are  same");
         }else{
             System.out.println("Both firstName not at the same location");
         }
-
 
         // Use String Constructor with empty constructor
 

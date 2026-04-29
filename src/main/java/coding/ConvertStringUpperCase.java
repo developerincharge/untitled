@@ -7,7 +7,7 @@ public class ConvertStringUpperCase {
     public static void main(String[] args) {
 
         List<String> nameList = List.of("bob", "jamie", "jill", "rick", "rick");
-        System.out.println("Names List toLowerCase : "+nameList);
+        System.out.println("Names List in LowerCase : "+nameList);
 
         List<String> namesListUpperCase = nameList
                 .parallelStream().distinct()
